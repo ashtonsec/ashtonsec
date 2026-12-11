@@ -1,16 +1,29 @@
-## Hi there 👋
+```text
+C:\Users\Ashton> whoami
 
-<!--
-**ashtonsec/ashtonsec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Incident Response Analyst
 
-Here are some ideas to get you started:
+C:\Users\Ashton> interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ├── Cybersecurity
+  ├── Digital Forensics
+  ├── Malware Analysis
+  └── Security Automation
+
+C:\Users\Ashton> currently_learning
+
+  ├── CompTIA CySA+
+  ├── Python
+  ├── PowerShell
+  └── Git & GitHub
+
+C:\Users\Ashton> status
+
+Learning. Investigating. Building.
+
+C:\Users\Ashton> exit
+
+Process still running...
+
+█
+```
