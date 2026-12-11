@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="530" viewBox="0 0 800 530" role="img" aria-labelledby="title desc">
+<title id="title">Ashton's terminal</title><desc id="desc">Senior Incident Response Analyst. Interests: cybersecurity, digital forensics, malware analysis, security automation. Currently learning CySA+, Python, PowerShell, Git and GitHub.</desc>
+<rect x="1" y="1" width="798" height="528" rx="16" fill="#241c24" stroke="#59404f" stroke-width="2"/>
+<path d="M2 48 H798" stroke="#59404f"/>
+<circle cx="25" cy="24" r="6" fill="#ff5f57"/><circle cx="45" cy="24" r="6" fill="#febc2e"/><circle cx="65" cy="24" r="6" fill="#28c840"/>
+<g font-family="Consolas, Menlo, Monaco, monospace" font-size="16" fill="#f5e5ed">
+<text x="400" y="29" text-anchor="middle" font-size="13">ashton.exe — terminal</text>
+<g fill="#efa9c5"><text x="28" y="83">C:\Users\Ashton&gt; whoami</text><text x="28" y="153">C:\Users\Ashton&gt; interests</text><text x="28" y="278">C:\Users\Ashton&gt; currently_learning</text><text x="28" y="403">C:\Users\Ashton&gt; status</text><text x="28" y="463">C:\Users\Ashton&gt; exit</text></g>
+<text x="28" y="110">Senior Incident Response Analyst</text>
+<text x="44" y="180">├── Cybersecurity</text><text x="44" y="202">├── Digital Forensics</text><text x="44" y="224">├── Malware Analysis</text><text x="44" y="246">└── Security Automation</text>
+<text x="44" y="305">├── CompTIA CySA+</text><text x="44" y="327">├── Python</text><text x="44" y="349">├── PowerShell</text><text x="44" y="371">└── Git &amp; GitHub</text>
+<text x="28" y="430">Learning. Investigating. Building.</text><text x="28" y="490">Process still running...</text>
+</g><rect x="28" y="503" width="9" height="15" fill="#efa9c5"/>
+</svg>
